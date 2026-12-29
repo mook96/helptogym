@@ -1,0 +1,13 @@
+node_modules/
+.wrangler/
+site/exercise/
+site/workouts/
+site/workouts.html
+site/build.html
+site/plans.html
+site/p.html
+site/about.html
+site/sitemap.xml
+site/robots.txt
+.claude/settings.local.json
+.dev.vars

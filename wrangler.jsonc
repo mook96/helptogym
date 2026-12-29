@@ -1,0 +1,6 @@
+{
+  "name": "helptogym",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site/", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "helptogym.com", "custom_domain": true }]
+}

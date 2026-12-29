@@ -1,0 +1,6 @@
+{
+  "name": "helptogym-www",
+  "main": "worker/www.mjs",
+  "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "www.helptogym.com", "custom_domain": true }]
+}
